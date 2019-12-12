@@ -7,6 +7,10 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | RF002  | El sistema debe mostrar los espacios disponibles de los parqueaderos. | Visualizador de espacios |
 | RF003  | El sistema debe mostrar un tiempo estimado de disponibilidad de los espacios en el parqueadero. | Visualizador de espacios |
 | RF004  | El sistema debe mostrar un tiempo estimado en el que se podrían liberar espacios. | Visualizador de espacios |
+| RF005  | El sistema deberá recolectar los datos que se produzcan por el uso de la misma. |  |
+| RF006  | El sistema deberá permitir registrar la información relacionada con los parqueaderos (Dirección, latitud, longitud, número de espacios). | Gestión del parqueadero |
+| RF007  | El sistema deberá permitir registrar otros servicios que se oferten en el parqueadero (tipo de servicio, costo). | Gestión del parqueadero |
+| RF008  | El sistema deberá permitir a los parqueaderos el informar sobre la disponibilidad/no disponibilidad de sus espacios. | Gestión del parqueadero |
 
 
 ## Casos de uso
