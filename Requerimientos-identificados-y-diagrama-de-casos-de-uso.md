@@ -1,5 +1,5 @@
-## Requerimientos Funcionales
-Los requerimientos identificados son asociados a módulos de desarrollo para un mejor comprensión de la perspectiva del producto a realizar
+## Identificación de Requerimientos
+Los requerimientos identificados se los asocio a módulos de desarrollo para un mejor comprensión de la perspectiva del producto a realizar.
 
 | Código | Descripción | Módulo |
 | ------------- | ------------- | ------------- |
@@ -13,7 +13,7 @@ Los requerimientos identificados son asociados a módulos de desarrollo para un 
 
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/casos%20de%20uso.PNG)
 
-## Especificación
+## Especificación de Requerimientos
 | Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
 | ------------- | ------------- | ------------- |
 | **Nombre:**| Visualizar parqueaderos disponibles | Codigo: RF001 |
