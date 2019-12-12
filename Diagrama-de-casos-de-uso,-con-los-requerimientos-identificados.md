@@ -2,7 +2,7 @@
 
 * El sistema debe permitir visualizar la disponibilidad de los parqueaderos.
 
-| Primer encabezado | Segundo encabezado |
-| ------------- | ------------- |
+| Código | Descripción | Módulo |
+| ------------- | ------------- | ------------- |
 | Contenido de la celda  | Contenido de la celda  |
 | Contenido de la celda  | Contenido de la celda  |
