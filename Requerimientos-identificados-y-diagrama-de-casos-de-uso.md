@@ -20,7 +20,7 @@ Los requerimientos identificados son asociados a módulos de desarrollo para un 
 | **Descripción:**| Este caso de uso permite mostrar los parqueaderos que se encuentren disponibles al usuario| 
 | **Actores:** | Conductor, Conductor socio |
 | **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados|
-| **Pos condiciones:** | Se muestran los parqueaderos|
+| **Pos condiciones:** | El conductor puede ver  los parqueaderos|
 
 
 | Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
@@ -29,4 +29,4 @@ Los requerimientos identificados son asociados a módulos de desarrollo para un 
 | **Descripción:**| Este caso de uso permite mostrar los espacios de estacionamiento disponibles dentro de los parqueaderos| 
 | **Actores:** | Conductor, Conductor socio |
 | **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados|
-| **Pos condiciones:** | Se muestran los estacionamientos|
+| **Pos condiciones:** | El conductor puede ver los estacionamientos|
