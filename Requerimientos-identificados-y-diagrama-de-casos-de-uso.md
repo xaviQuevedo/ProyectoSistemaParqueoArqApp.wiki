@@ -17,4 +17,4 @@ Los requerimientos identificados son asociados a módulos de desarrollo para un 
 | Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
 | ------------- | ------------- | ------------- |
 | Nombre: Visualizar parqueaderos disponibles | Codigo: RF001 |
-
+| ------------- | ------------- |
