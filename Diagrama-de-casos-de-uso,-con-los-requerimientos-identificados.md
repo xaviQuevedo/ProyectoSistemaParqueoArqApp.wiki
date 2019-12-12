@@ -5,4 +5,4 @@
 | Código | Descripción | Módulo |
 | ------------- | ------------- | ------------- |
 | RF001  | El sistema debe permitir visualizar la disponibilidad de los parqueaderos.  | Visualizador de espacios |
-| Contenido de la celda  | Contenido de la celda  |
+| RF002  | El sistema debe mostrar los espacios disponibles de los parqueaderos.  | Visualizador de espacios |
