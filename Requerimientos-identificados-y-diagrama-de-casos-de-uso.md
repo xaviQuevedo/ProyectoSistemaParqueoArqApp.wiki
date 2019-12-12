@@ -1,4 +1,5 @@
 ## Requerimientos Funcionales
+_Los requerimientos identificados son asociados a módulos de desarrollo para un mejor comprensión de la perspectiva del producto a realizar. _
 
 | Código | Descripción | Módulo |
 | ------------- | ------------- | ------------- |
