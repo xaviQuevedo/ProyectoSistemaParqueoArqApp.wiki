@@ -12,11 +12,6 @@ Los requerimientos identificados son asociados a módulos de desarrollo para un 
 ## Casos de uso
 
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/casos%20de%20uso.PNG)
-
-## Especificación
-| Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
-| ------------- | ------------- | ------------- |
-| Nombre: Visualizar parqueaderos disponibles | Codigo: RF001 |
 {|
 |Naranja
 |Manzana
@@ -27,3 +22,8 @@ Los requerimientos identificados son asociados a módulos de desarrollo para un 
 |Mantequilla
 |Helado 
 |}
+## Especificación
+| Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
+| ------------- | ------------- | ------------- |
+| Nombre: Visualizar parqueaderos disponibles | Codigo: RF001 |
+
