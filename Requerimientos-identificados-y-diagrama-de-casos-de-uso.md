@@ -15,8 +15,12 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | RF010  | El sistema deberá permitir a los parqueaderos ver información sobre el uso de los espacios de parqueo (tiempo de uso del espacio, hora de llegada, hora de salida prevista, valor a cancelar) | Gestión del parqueadero |
 | RF011  | El sistema deberá permitir a los parqueaderos aplicar temas de descuento o promociones como incentivos para atraer clientes. | Gestión del parqueadero |
 | RF012  | El sistema deberá permitir a los parqueaderos ser quienes fijen el valor por el estacionamiento según las características que este posea (techo, aire libre) | Gestión del parqueadero |
-| RF013  | El sistema deberá calcular el valor a pagar en base al tiempo del parqueo. | Gestión del parqueadero |
-| RF014  | El sistema deberá contar con un mecanismo de tarjetas recargables para los socios. | Gestión del parqueadero |
+| RF013  | El sistema deberá calcular el valor a pagar en base al tiempo del parqueo. | Gestión de cobros |
+| RF014  | El sistema deberá contar con un mecanismo de tarjetas recargables para los socios. | Gestión de cobros |
+| RF015  | El sistema deberá permitir a los socios (conductores) realizar reservas de los espacios de parqueo. | Gestión de cobros |
+| RF016  | El sistema deberá permitir al socio realizar el pago con la tarjeta electrónica. | Gestión de cobros |
+| RF017  | El sistema deberá permitir reportar el robo o pérdida de la tarjeta digital. | Gestión de cobros |
+| RF018  | El sistema deberá controlar el estado de la tarjeta mediante el saldo que posea (saldo >= $0.25 = activo) | Gestión de cobros |
 
 ## Casos de uso
 
