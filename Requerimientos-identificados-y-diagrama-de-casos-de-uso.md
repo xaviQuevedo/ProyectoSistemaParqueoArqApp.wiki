@@ -21,6 +21,11 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | RF016  | El sistema deberá permitir al socio realizar el pago con la tarjeta electrónica. | Gestión de cobros |
 | RF017  | El sistema deberá permitir reportar el robo o pérdida de la tarjeta digital. | Gestión de cobros |
 | RF018  | El sistema deberá controlar el estado de la tarjeta mediante el saldo que posea (saldo >= $0.25 = activo) | Gestión de cobros |
+| RF019  | El sistema deberá permitir recargar el saldo de la tarjeta implementando “pasarelas de pagos” | Gestión de cobros |
+| RF020  | El sistema deberá permitir al socio consultar el saldo de la tarjeta. | Gestión de cobros |
+| RF021  | El sistema deberá notificar al socio el tiempo que dispone según su saldo cuando se use la tarjeta. | Gestión de cobros |
+| RF022  | El sistema deberá registrar todas las acciones que se realicen con la tarjeta(recargas, cambios de estado…) | Gestión de cobros |
+| RF023  | El sistema deberá permitir al socio pagar los servicios adicionales con la tarjeta digital. | Gestión de cobros |
 
 ## Casos de uso
 
