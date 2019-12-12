@@ -18,6 +18,6 @@ Los requerimientos identificados son asociados a módulos de desarrollo para un 
 | ------------- | ------------- | ------------- |
 | **Nombre:**| Visualizar parqueaderos disponibles | Codigo: RF001 |
 | **Descripción:**| Este caso de uso permite mostrar los parqueaderos que se encuentren disponibles al usuario| 
-| **Actores:** | Conductor |
-| **Condiciones Previas:** ||
-| **Pos condiciones:** ||
+| **Actores:** | * Conductor * Conductor socio |
+| **Condiciones Previas:** |El conductor accede a la application|
+| **Pos condiciones:** | Se mostraran los parqueaderos|
