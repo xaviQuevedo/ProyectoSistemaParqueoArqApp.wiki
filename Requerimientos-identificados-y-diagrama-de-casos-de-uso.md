@@ -25,8 +25,8 @@ Los requerimientos identificados son asociados a módulos de desarrollo para un 
 
 | Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
 | ------------- | ------------- | ------------- |
-| **Nombre:**| Visualizar parqueaderos disponibles | Codigo: RF001 |
-| **Descripción:**| Este caso de uso permite mostrar los parqueaderos que se encuentren disponibles al usuario| 
+| **Nombre:**| Visualizar espacios de estacionamiento disponibles | Codigo: RF002 |
+| **Descripción:**| Este caso de uso permite mostrar los espacios de estacionamiento disponibles dentro de los parqueaderos| 
 | **Actores:** | Conductor, Conductor socio |
 | **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos|
-| **Pos condiciones:** | Se muestran los parqueaderos|
+| **Pos condiciones:** | Se muestran los estacionamientos|
