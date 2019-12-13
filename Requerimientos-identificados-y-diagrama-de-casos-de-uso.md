@@ -137,7 +137,7 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | **Pos condiciones:** | El sistema guardara el precio del espacio del parqueadero.|
 
 
-| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:13/12/19 |
 | ------------- | ------------- | ------------- |
 | **Nombre:**| Adquirir tarjeta digital  | Código: REU12 |
 | **Descripción:**| Este caso de uso permite a un conductor usar un mecanismo para adquirir las tarjetas digitales. | 
@@ -146,7 +146,7 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | **Pos condiciones:** | El conductor puede usar la tarjeta digital.|
 
 
-| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:13/12/19 |
 | ------------- | ------------- | ------------- |
 | **Nombre:**| Realizar reserva de espacio  | Código: REU13 |
 | **Descripción:**| Este caso de uso permite al conductor realizar la reserva de un espacio de estacionamiento de los parqueaderos y este tendrá una duración de 10 min. | 
@@ -155,10 +155,28 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | **Pos condiciones:** | La reserva se ha realizado.|
 
 
-| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:13/12/19 |
 | ------------- | ------------- | ------------- |
 | **Nombre:**| Reportar robo o perdida de tarjeta | Código: REU14 |
 | **Descripción:**| Este caso de uso permite al conductor socio reportar que su tarjeta ha sido robada o perdida para que esta sea bloqueada. | 
 | **Actores:** | Conductor socio |
 | **Condiciones Previas:** | Contar con la tarjeta digital |
 | **Pos condiciones:** | La tarjeta pasa al estado de bloqueada.|
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:13/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Notificar tiempo disponible según el saldo de la tarjeta | Código: REU15 |
+| **Descripción:**| Este caso de uso permite informar al conductor socio el tiempo que dispone dependiendo saldo de su tarjeta digital cuando realice alguna acción (búsqueda, reserva y alquiler). | 
+| **Actores:** | Conductor socio |
+| **Condiciones Previas:** | Contar con la tarjeta digital |
+| **Pos condiciones:** | El conductor socio es notificado.|
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:13/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Consultar saldo disponible | Código: REU16 |
+| **Descripción:**| Este caso de uso permite informar al conductor el saldo restante con el que cuenta la tarjeta digital. | 
+| **Actores:** | Conductor socio |
+| **Condiciones Previas:** | Contar con la tarjeta digital |
+| **Pos condiciones:** | El conductor puede ver su saldo.|
