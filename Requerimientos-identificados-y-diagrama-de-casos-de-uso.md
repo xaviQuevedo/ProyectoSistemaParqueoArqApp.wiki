@@ -18,7 +18,7 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | RF013  | El sistema deberá calcular el valor a pagar en base al tiempo del parqueo. | Gestión de cobros |
 | RF014  | El sistema deberá contar con un mecanismo de tarjetas recargables para los socios. | Gestión de cobros |
 | RF015  | El sistema deberá permitir a los socios (conductores) realizar reservas de los espacios de parqueo. | Gestión de cobros |
-| RF016  | El sistema deberá permitir al socio realizar el pago con la tarjeta electrónica. | Gestión de cobros |
+| RF016  | El sistema deberá permitir al socio realizar el pago del espacio y servicios adicionales con la tarjeta electrónica. | Gestión de cobros |
 | RF017  | El sistema deberá permitir reportar el robo o pérdida de la tarjeta digital. | Gestión de cobros |
 | RF018  | El sistema deberá controlar el estado de la tarjeta mediante el saldo que posea (saldo >= $0.25 = activo) | Gestión de cobros |
 | RF019  | El sistema deberá permitir recargar el saldo de la tarjeta implementando “pasarelas de pagos” | Gestión de cobros |
