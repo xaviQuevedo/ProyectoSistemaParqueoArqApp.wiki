@@ -25,7 +25,6 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | RF020  | El sistema deberá permitir al socio consultar el saldo de la tarjeta. | Gestión de cobros |
 | RF021  | El sistema deberá notificar al socio el tiempo que dispone según su saldo cuando se use la tarjeta. | Gestión de cobros |
 | RF022  | El sistema deberá registrar todas las acciones que se realicen con la tarjeta(recargas, cambios de estado…) | Gestión de cobros |
-| RF023  | El sistema deberá permitir al socio pagar los servicios adicionales con la tarjeta digital. | Gestión de cobros |
 
 ## Casos de uso
 
