@@ -91,10 +91,52 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
 | ------------- | ------------- | ------------- |
 | **Nombre:**| Registrar servicios adicionales. | Código: REU07 |
-| **Descripción:**| Este caso de uso permite registrar algún servicio adicional que ofrezca el parqueadero. | 
+| **Descripción:**| Este caso de uso permite registrar algún servicio adicional que ofrezca el parqueadero(tipo de servicio y costo). | 
 | **Actores:** | Gestor Parqueadero |
 | **Condiciones Previas:** |Parqueaderos registrados|
 | **Pos condiciones:** | El registre la información de servicio/s adicionales que ofrezca un parqueadero. |
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Informar disponibilidad/no disponibilidad de espacios. | Código: REU08 |
+| **Descripción:**| Este caso de uso permite cambiar la disponibilidad de los espacios de los parqueaderos. | 
+| **Actores:** | Gestor Parqueadero |
+| **Condiciones Previas:** |Parqueaderos registrados|
+| **Pos condiciones:** | El sistema cambiara el estado del parqueadero.|
+
+
+
+
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Ver información del uso de espacios. | Código: REU09 |
+| **Descripción:**| Este caso de uso permite mostrar al gestor del parqueadero información del espacio(Hora de llegada,Hora de salida,Valor a cancelar,tiempo de uso del espacio). | 
+| **Actores:** | Conductor, Conductor socio |
+| **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados|
+| **Pos condiciones:** | El conductor podrá ver el tiempo de disponibilidad|
+
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Aplicar descuentos o promociones. | Código: REU10 |
+| **Descripción:**| Este caso de uso permite registrar descuentos o promociones de los parqueaderos apliquen para ganar clientela. | 
+| **Actores:** | Gestor Parqueadero |
+| **Condiciones Previas:** |Parqueaderos registrados|
+| **Pos condiciones:** | El sistema registrar políticas para ganar clientela.|
+
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Fijar precio de estacionamiento. | Código: REU11 |
+| **Descripción:**| Este caso de uso permite asignar a cada espacio un costo(Si tiene techo o no, etc). | 
+| **Actores:** | Gestor Parqueadero |
+| **Condiciones Previas:** |Parqueaderos registrados|
+| **Pos condiciones:** | El sistema guardara el precio del espacio del parqueadero.|
+
 
 
 
