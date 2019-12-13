@@ -31,19 +31,71 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/casos%20de%20uso.PNG)
 
 ## Especificación de Requerimientos
-| Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
 | ------------- | ------------- | ------------- |
-| **Nombre:**| Visualizar parqueaderos disponibles y sus espacios de estacionamiento | Codigo: REU01 |
+| **Nombre:**| Visualizar parqueaderos disponibles y sus espacios de estacionamiento | Código: REU01 |
 | **Descripción:**| Este caso de uso permite mostrar al conductor los parqueaderos que se encuentren disponibles y los espacios de estacionamiento que poseen | 
 | **Actores:** | Conductor, Conductor socio |
 | **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados|
 | **Pos condiciones:** | El conductor puede ver  los parqueaderos y sus estacionamientos|
 
 
-| Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
 | ------------- | ------------- | ------------- |
-| **Nombre:**| Mostrar tiempo estimado de disponibilidad de espacios. | Codigo: REU02 |
+| **Nombre:**| Mostrar tiempo estimado de disponibilidad de espacios. | Código: REU02 |
 | **Descripción:**| Este caso de uso permite mostrar al conductor un tiempo estimado en donde los espacios de estacionamiento estarán disponibles con el fin de que ver si cuenta con el tiempo para llegar al lugar. | 
 | **Actores:** | Conductor, Conductor socio |
 | **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados|
 | **Pos condiciones:** | El conductor podrá ver el tiempo de disponibilidad|
+
+| Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Acceder a ubicación | Codigo: REU03 |
+| **Descripción:**| Este caso de uso permite al sistema acceder a la ubicacion del conductor. | 
+| **Actores:** | Conductor, Conductor socio |
+| **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados|
+| **Pos condiciones:** | El sistema obtenga los datos de ubicación|
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Recopilar datos producidos. | Código: REU04 |
+| **Descripción:**| Este caso de uso permite al sistema guardar todos los datos de consultas de los conductores. | 
+| **Actores:** | Conductor, Conductor socio |
+| **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados|
+| **Pos condiciones:** | El conductor podrá ver el tiempo de disponibilidad|
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Mostrar tiempo estimado de liberación de espacio. | Código: REU05 |
+| **Descripción:**| Este caso de uso permite mostrar al conductor un tiempo estimado que podrá utilizar el espacio. | 
+| **Actores:** | Conductor, Conductor socio |
+| **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados|
+| **Pos condiciones:** | El conductor podrá ver el tiempo de que puede ocupar el espacio. | 
+
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Registrar información de parqueaderos. | Código: REU06 |
+| **Descripción:**| Este caso de uso permite registrar información del parqueadero (Dirección, latitud, longitud, número de espacios, si es al aire libre o con techo).| 
+| **Actores:** | Gestor Parqueadero|
+| **Condiciones Previas:** |Un parqueadero que desee prestar sus servicios. |
+| **Pos condiciones:** | El sistema guarde la información del parqueadero.|
+
+
+
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:12/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Registrar servicios adicionales. | Código: REU07 |
+| **Descripción:**| Este caso de uso permite registrar algún servicio adicional que ofrezca el parqueadero. | 
+| **Actores:** | Gestor Parqueadero |
+| **Condiciones Previas:** |Parqueaderos registrados|
+| **Pos condiciones:** | El registre la información de servicio/s adicionales que ofrezca un parqueadero. |
+
+
+
+
