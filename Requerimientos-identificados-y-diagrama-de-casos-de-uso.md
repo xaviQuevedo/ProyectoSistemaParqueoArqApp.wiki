@@ -5,15 +5,16 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | ------------- | ------------- | ------------- |
 | RF001  | El sistema debe permitir visualizar la disponibilidad de los parqueaderos y sus espacios de estacionamiento. | Visualizador de espacios |
 | RF002  | El sistema debe permitir mostrar los parqueaderos cercanos al conductor accediendo a su ubicación. | Visualizador de espacios |
-| RF003  | El sistema debe mostrar un tiempo estimado en el que se podrían liberar espacios. | Visualizador de espacios |
-| RF004  | El sistema deberá recolectar los datos que se produzcan por el uso de la misma. |  |
-| RF005  | El sistema deberá permitir registrar la información relacionada con los parqueaderos (Dirección, latitud, longitud, número de espacios). | Gestión del parqueadero |
-| RF006  | El sistema deberá permitir registrar otros servicios que se oferten en el parqueadero (tipo de servicio, costo). | Gestión del parqueadero |
-| RF007  | El sistema deberá permitir a los parqueaderos el informar sobre la disponibilidad/no disponibilidad de sus espacios. | Gestión del parqueadero |
-| RF008  | El sistema debe dar libertad a los parqueaderos de cambiar su disponibilidad (por obras u otros motivos ). | Gestión del parqueadero |
-| RF009  | El sistema deberá permitir a los parqueaderos ver información sobre el uso de los espacios de parqueo (tiempo de uso del espacio, hora de llegada, hora de salida prevista, valor a cancelar) | Gestión del parqueadero |
-| RF010  | El sistema deberá permitir a los parqueaderos aplicar descuentos o promociones como incentivos para atraer clientes. | Gestión del parqueadero |
-| RF011  | El sistema deberá permitir a los parqueaderos ser quienes fijen el valor por el estacionamiento según las características que este posea (techo, aire libre) | Gestión del parqueadero |
+| RF003  | El sistema debe mostrar un tiempo estimado de disponibilidad de los espacios en el parqueadero. | Visualizador de espacios |
+| RF004  | El sistema debe mostrar un tiempo estimado en el que se podrían liberar espacios. | Visualizador de espacios |
+| RF005  | El sistema deberá recolectar los datos que se produzcan por el uso de la misma. |  |
+| RF006  | El sistema deberá permitir registrar la información relacionada con los parqueaderos (Dirección, latitud, longitud, número de espacios). | Gestión del parqueadero |
+| RF007  | El sistema deberá permitir registrar otros servicios que se oferten en el parqueadero (tipo de servicio, costo). | Gestión del parqueadero |
+| RF008  | El sistema deberá permitir a los parqueaderos el informar sobre la disponibilidad/no disponibilidad de sus espacios. | Gestión del parqueadero |
+| RF009  | El sistema debe dar libertad a los parqueaderos de cambiar su disponibilidad (por obras u otros motivos ). | Gestión del parqueadero |
+| RF010  | El sistema deberá permitir a los parqueaderos ver información sobre el uso de los espacios de parqueo (tiempo de uso del espacio, hora de llegada, hora de salida prevista, valor a cancelar) | Gestión del parqueadero |
+| RF011  | El sistema deberá permitir a los parqueaderos aplicar descuentos o promociones como incentivos para atraer clientes. | Gestión del parqueadero |
+| RF012  | El sistema deberá permitir a los parqueaderos ser quienes fijen el valor por el estacionamiento según las características que este posea (techo, aire libre) | Gestión del parqueadero |
 | RF012  | El sistema deberá calcular el valor a pagar en base al tiempo del parqueo. | Gestión de cobros |
 | RF013  | El sistema deberá contar con un mecanismo de tarjetas recargables para los socios. | Gestión de cobros |
 | RF014  | El sistema deberá permitir a los socios (conductores) realizar reservas de los espacios de parqueo. | Gestión de cobros |
