@@ -50,9 +50,9 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
 | ------------- | ------------- | ------------- |
 | **Nombre:**| Acceder a ubicación | Codigo: REU03 |
-| **Descripción:**| Este caso de uso permite al sistema acceder a la ubicacion del conductor. | 
-| **Actores:** | Conductor, Conductor socio |
-| **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados|
+| **Descripción:**| Este caso de uso permite al sistema acceder a la ubicación del conductor a través del uso del GPS. | 
+| **Actores:** | Conductor, Conductor socio, GPS |
+| **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados, Tener activado el GPS|
 | **Pos condiciones:** | El sistema obtenga los datos de ubicación|
 
 
@@ -167,7 +167,7 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | Sistema Parqueaderos | Versión: 1.0 | Fecha:13/12/19 |
 | ------------- | ------------- | ------------- |
 | **Nombre:**| Notificar tiempo disponible según el saldo de la tarjeta | Código: REU15 |
-| **Descripción:**| Este caso de uso permite informar al conductor socio el tiempo que dispone dependiendo saldo de su tarjeta digital cuando realice alguna acción (búsqueda, reserva y alquiler). | 
+| **Descripción:**| Este caso de uso permite informar al conductor socio el tiempo que dispone dependiendo el saldo de su tarjeta digital cuando realice alguna acción (búsqueda, reserva y alquiler). | 
 | **Actores:** | Conductor socio |
 | **Condiciones Previas:** | Contar con la tarjeta digital |
 | **Pos condiciones:** | El conductor socio es notificado.|
@@ -180,3 +180,21 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | **Actores:** | Conductor socio |
 | **Condiciones Previas:** | Contar con la tarjeta digital |
 | **Pos condiciones:** | El conductor puede ver su saldo.|
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:13/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Realizar recarga de saldo | Código: REU17 |
+| **Descripción:**| Este caso de uso permite al conductor socio recargar el saldo de su tarjeta digital por medio de una pasarela de pagos. | 
+| **Actores:** | Conductor socio, Pasarela de pagos |
+| **Condiciones Previas:** | Contar con la tarjeta digital |
+| **Pos condiciones:** | El conductor recarga su saldo.|
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:13/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Pagar con la tarjeta de socio | Código: REU18 |
+| **Descripción:**| Este caso de uso permite al conductor socio pagar tanto el costo del estacionamiento como otros servicios adicionales que pueda tener el Parqueadero. | 
+| **Actores:** | Conductor socio|
+| **Condiciones Previas:** | Contar con la tarjeta digital, Tener saldo suficiente |
+| **Pos condiciones:** | El conductor puede abandonar el parqueadero con su vehículo. |
