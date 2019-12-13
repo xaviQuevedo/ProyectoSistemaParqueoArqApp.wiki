@@ -34,25 +34,16 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 ## Especificación de Requerimientos
 | Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
 | ------------- | ------------- | ------------- |
-| **Nombre:**| Visualizar parqueaderos disponibles | Codigo: REU01 |
-| **Descripción:**| Este caso de uso permite mostrar los parqueaderos que se encuentren disponibles al usuario| 
+| **Nombre:**| Visualizar parqueaderos disponibles y sus espacios de estacionamiento | Codigo: REU01 |
+| **Descripción:**| Este caso de uso permite mostrar al conductor los parqueaderos que se encuentren disponibles y los espacios de estacionamiento que poseen | 
 | **Actores:** | Conductor, Conductor socio |
 | **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados|
-| **Pos condiciones:** | El conductor puede ver  los parqueaderos|
+| **Pos condiciones:** | El conductor puede ver  los parqueaderos y sus estacionamientos|
 
 
 | Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
 | ------------- | ------------- | ------------- |
-| **Nombre:**| Visualizar espacios de estacionamiento disponibles | Codigo: REU02 |
-| **Descripción:**| Este caso de uso permite mostrar los espacios de estacionamiento disponibles dentro de los parqueaderos| 
-| **Actores:** | Conductor, Conductor socio |
-| **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados|
-| **Pos condiciones:** | El conductor puede ver los estacionamientos|
-
-
-| Sistema Parqueaderos | Version: 1.0 | Fecha:12/12/19 |
-| ------------- | ------------- | ------------- |
-| **Nombre:**| Mostrar tiempo estimado de disponibilidad de espacios. | Codigo: REU03 |
+| **Nombre:**| Mostrar tiempo estimado de disponibilidad de espacios. | Codigo: REU02 |
 | **Descripción:**| Este caso de uso permite mostrar al conductor un tiempo estimado en donde los espacios de estacionamiento estarán disponibles con el fin de que ver si cuenta con el tiempo para llegar al lugar. | 
 | **Actores:** | Conductor, Conductor socio |
 | **Condiciones Previas:** |El conductor accede al sistema, Haber aceptado las condiciones de recolección de datos, Parqueaderos registrados|
