@@ -198,3 +198,21 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 | **Actores:** | Conductor socio|
 | **Condiciones Previas:** | Contar con la tarjeta digital, Tener saldo suficiente |
 | **Pos condiciones:** | El conductor puede abandonar el parqueadero con su vehículo. |
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:13/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Calcular valor a pagar | Código: REU19 |
+| **Descripción:**| Este caso de uso se encarga de calcular el precio a pagar tomando en cuenta el costo del espacio y el tiempo que permanezca el vehículo estacionado, adicionalmente tomando en cuenta los descuentos o promociones. | 
+| **Actores:** | Conductor socio |
+| **Condiciones Previas:** | Solicitud de pago |
+| **Pos condiciones:** | El costo a pagar es mostrado. |
+
+
+| Sistema Parqueaderos | Versión: 1.0 | Fecha:13/12/19 |
+| ------------- | ------------- | ------------- |
+| **Nombre:**| Registrar acciones realizadas | Código: REU20 |
+| **Descripción:**| Este caso de uso se encarga de registrar las acciones que se realicen con la tarjeta digital como (recargas, reservas, pagos | 
+| **Actores:** | Conductor socio |
+| **Condiciones Previas:** | Acciones realizadas |
+| **Pos condiciones:** | Las acciones se registran. |
