@@ -1,1 +1,1 @@
-.
+![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Diagrama%20de%20arquitectura.png)
