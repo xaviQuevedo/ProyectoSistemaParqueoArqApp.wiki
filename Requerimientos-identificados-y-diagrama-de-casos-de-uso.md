@@ -29,7 +29,7 @@ Los requerimientos identificados se los asocio a módulos de desarrollo para un 
 
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/casos%20de%20uso.PNG)
 
-Los actores del sistema se los eligieron apartir de la descripción de documento:
+Los actores que interviienen  en el sistema se los obtuvo a partir de la descripción de documento de problema:
 * En el cual nos habla que habrá un usuario que podrá consultar los parqueaderos disponibles.
 * Un gestor del parqueadero que administrara el parqueadero.
 * GPS para permitir sacar la ubicación del parqueadero y del cliente.
