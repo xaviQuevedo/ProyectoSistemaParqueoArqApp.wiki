@@ -4,6 +4,7 @@ La arquitectura se eligió que la implementación puede ser median una plataform
 
 A continuación se describe las funciones de los actores de la plataforma según la arquitectura propuesta:
 * Conductor
+* * * * * 
 ** Consultar los parqueaderos disponibles
 ** Consultar la liberación de espacios en un parqueadero que el seleccione.
 * Conductor socio
