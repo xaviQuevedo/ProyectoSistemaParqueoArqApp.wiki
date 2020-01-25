@@ -1,6 +1,6 @@
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Diagrama%20de%20arquitectura.png)
 
-La arquitectura se eligió que la implementación puede ser median una plataforma híbrida (web y móvil) dado que el conductor puede consultar desde su dispositivo móvil los parqueaderos libres mas cercanos y la plataforma mostrarle la ruta a seguir hasta el parqueadero se utilizara el GPS del dispositivo de consulta y para mostrar el mapa se utilizara la libreria Openlayers API.
+La arquitectura se eligió para la implementación podria ser mediante una plataforma híbrida (web y móvil) dado que el conductor puede consultar (Consultas a la base de datos) desde su dispositivo móvil los parqueaderos libres mas cercanos y la plataforma mostrarle la ruta a seguir hasta el parqueadero se utilizara el GPS del dispositivo de consulta y para mostrar el mapa se utilizara la libreria Openlayers API.
 
 A continuación se describe las funciones de los actores de la plataforma según la arquitectura propuesta:
 * Conductor
