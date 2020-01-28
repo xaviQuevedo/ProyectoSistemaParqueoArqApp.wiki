@@ -1,9 +1,26 @@
 ### Modelo de dominio puro ###
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Modelo%20de%20dominio%20puro.png?raw=true)
 
-| Entidad| Relacion| Entidad con la que se relaciona|Multiciplidad|
+| Entidad| Relación| Entidad con la que se relaciona|Multiplicidad|
 | ------------- | ------------- | ------------- |------------- |
-| Gestor Parqueadero| Composición | Parqueadero | 1-1 |
+| Gestor Parqueadero| Agregación| Parqueadero | 1-1 |
 
-:  En la entidad  **Gestor Parqueadero**  manejaremos información del encargado de actualizar información sobre el parqueadero por eso la relación de composición dado que la entidad **Parqueadero** debe conocer quien lo gestiona y la multiciplidad se da de uno a uno dado que solo un gestor podra manejar trabajar con la entidad **Parqueadero**  
+
+| Entidad| Relación| Entidad con la que se relaciona|Multiplicidad|
+| ------------- | ------------- | ------------- |------------- |
+| | | | |
+
+En la entidad  **Gestor Parqueadero**  manejaremos información del encargado como : Nombre, Apellidos, Numero de cédula, Usuario y Contraseña. Es el encargado de actualizar información sobre el parqueadero por eso la relación de agregación dado que la entidad **Parqueadero** debe conocer quien lo gestiona y la multiplicidad se da de uno a uno por que un solo un gestor podrá manejar trabajar con la entidad **Parqueadero**
+
+| Entidad| Relación| Entidad con la que se relaciona|Multiplicidad|
+| ------------- | ------------- | ------------- |------------- |
+|Servicios Adicionales| Agregación |Parqueadero | 1-0..*|
+
+La entidad **Servicios Adicionales** manejaremos información como: Tipo de servicio, Descripción y Precio. La relación es agregación con **Parqueadero** dado que sera el que ofrezca dicho servicio/s adicionales la multiplicidad es de uno a 0 o mas dado que el un **Parqueadero** no podrá ofrecer ningún servicios adicional o varios servicios.
+
+| Entidad| Relación| Entidad con la que se relaciona|Multiplicidad|
+| ------------- | ------------- | ------------- |------------- |
+|Espacios |Composición | Parqueadero | 1-1..*|
+
+La entidad **Espacios** manejaremos como dimensiones del espacio, numero de espacios etc la cual posee una relación de agregación con **Parqueadero** lo que quiere decir que sin espacios no se da un **Parqueadero** y tiene una multiplicidad de uno a uno o mas, lo que significa que un **Parqueadero** debe poseer almenos un espacio para poder existir
 ### Modelo de dominio con patrones de diseño ###
