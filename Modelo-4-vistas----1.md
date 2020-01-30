@@ -23,6 +23,7 @@ Diagrama de Secuencia de Pago
 
 * **Vista de Procesos**
   * ##### Diagrama de Actividad #####
+En el diagrama de actividades es un flujo de trabajo que va seguir el sistema, identificando usuarios y las distintas actividades que dichos usuarios podrán realizar.
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Diagrama%20Actividades.png?raw=true)
 
 * **Vista de Despliegue**
