@@ -11,6 +11,7 @@ Para el proyecto **Sistema Parqueadero** vamos a utilizar los siguientes diagram
   * ##### Diagrama de Paquetes #####
 * **Vista de Procesos**
   * ##### Diagrama de Actividad #####
+![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Diagrama%20Actividades.png?raw=true)
 * **Vista Física**
   * ##### Diagrama de Despliegue #####
 * **+1 Vista de Escenarios**
