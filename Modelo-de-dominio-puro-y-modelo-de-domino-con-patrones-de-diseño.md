@@ -24,3 +24,7 @@ La entidad **Servicios Adicionales** manejaremos información como: Tipo de serv
 
 La entidad **Espacios** manejaremos como dimensiones del espacio, numero de espacios etc la cual posee una relación de agregación con **Parqueadero** lo que quiere decir que sin espacios no se da un **Parqueadero** y tiene una multiplicidad de uno a uno o mas, lo que significa que un **Parqueadero** debe poseer almenos un espacio para poder existir
 ### Modelo de dominio con patrones de diseño ###
+
+
+![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Modelo%20de%20dominio%20con%20patrones.PNG)
+
