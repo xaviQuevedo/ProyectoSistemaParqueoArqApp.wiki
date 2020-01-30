@@ -3,6 +3,9 @@ El modelo 4 vistas + 1 es un serie de diagramas UML en los cuales explica como v
 ![](https://jarroba.com/wp-content/uploads/2012/03/Kruchten.png)
 
 Para el proyecto **Sistema Parqueadero** vamos a utilizar los siguientes diagramas según la vista:
+* **+1 Vista de Escenarios**
+  * ##### Diagrama de Casos de Uso #####
+![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/raw/master/Diagramas/casos%20de%20uso.PNG)
 * **Vista Logica**
   * ##### Diagrama de Clases #####
   * ##### Diagrama de Secuencia #####
@@ -14,6 +17,3 @@ Para el proyecto **Sistema Parqueadero** vamos a utilizar los siguientes diagram
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Diagrama%20Actividades.png?raw=true)
 * **Vista Física**
   * ##### Diagrama de Despliegue #####
-* **+1 Vista de Escenarios**
-  * ##### Diagrama de Casos de Uso #####
-![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/raw/master/Diagramas/casos%20de%20uso.PNG)
