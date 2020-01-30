@@ -30,7 +30,7 @@ Los patrones que hemos escogido para implementarlos en el proyecto son los sigui
 Se implemento para las formas de pago, dado que el cliente puede tener varias formas de pagar en el tiempo se puede agregar mas métodos de pago.
 ### Estructurales
 #### Decorator 
-Se implemento en la clase Servicios Adicionales al agregar servicios adicionales
+Este patron permite agregar dinámicamente funcionalidades suplementarias a un objeto. Se lo implemento en la clase Servicios Adicionales para que facilite agregar otros servicios, es decir que con este patron se decora los objetos para darles más funcionalidad de la que tenian en un principio.
 ### Comportamiento
 
 
