@@ -4,14 +4,14 @@ El modelo 4 vistas + 1 es un serie de diagramas UML en los cuales explica como v
 
 Para el proyecto **Sistema Parqueadero** vamos a utilizar los siguientes diagramas según la vista:
 * **Vista Logica**
-  * ###Diagrama de Clases###
-  * ###Diagrama de Secuencia###
+  * ### Diagrama de Clases ###
+  * ### Diagrama de Secuencia ###
 * **Vista de Despliegue**
-  * ###Diagrama de Componentes###
-  * ###Diagrama de Paquetes###
+  * ### Diagrama de Componentes ###
+  * ### Diagrama de Paquetes ###
 * **Vista de Procesos**
-  * ###Diagrama de Actividad###
+  * ### Diagrama de Actividad ###
 * **Vista Física**
-  * ###Diagrama de Despliegue###
+  * ### Diagrama de Despliegue ###
 * **+1 Vista de Escenarios**
-  * ###Diagrama de Casos de Uso###
+  * ### Diagrama de Casos de Uso ###
