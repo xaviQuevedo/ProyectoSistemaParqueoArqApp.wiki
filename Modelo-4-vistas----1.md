@@ -11,6 +11,7 @@ Para el proyecto **Sistema Parqueadero** vamos a utilizar los siguientes diagram
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/diagrama%20de%20clases.PNG)
 
   * ##### Diagrama de Secuencia #####
+![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/diagrama%20de%20secuenciaPago.PNG)
 
 * **Vista de Procesos**
   * ##### Diagrama de Actividad #####
