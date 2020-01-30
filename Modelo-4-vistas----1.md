@@ -8,6 +8,8 @@ Para el proyecto **Sistema Parqueadero** vamos a utilizar los siguientes diagram
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/raw/master/Diagramas/casos%20de%20uso.PNG)
 * **Vista Logica**
   * ##### Diagrama de Clases #####
+![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/diagrama%20de%20clases.PNG)
+
   * ##### Diagrama de Secuencia #####
 * **Vista de Despliegue**
   * ##### Diagrama de Componentes #####
