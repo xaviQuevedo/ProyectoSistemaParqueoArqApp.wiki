@@ -26,10 +26,10 @@ La entidad **Espacios** manejaremos como dimensiones del espacio, numero de espa
 ### Modelo de dominio con patrones de diseño ###
 Los patrones que hemos escogido para implementarlos en el proyecto son los siguientes
 ### Creacional
-### ### Patrón Abstract factory 
+####Patrón Abstract factory 
 Se implemento para las formas de pago, dado que el cliente puede tener varias formas de pagar en el tiempo se puede agregar mas métodos de pago.
-#####Estructurales####
-Decorator 
+##### Estructurales
+### Decorator 
 Se implemento en la clase Servicios Adicionales al agregar servicios adicionales
 #####Comportamiento
 
