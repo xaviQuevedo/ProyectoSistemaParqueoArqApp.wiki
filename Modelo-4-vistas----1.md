@@ -15,6 +15,8 @@ Para el proyecto **Sistema Parqueadero** vamos a utilizar los siguientes diagram
 | ------------- | ------------- | ------------- |
 | Objeto Entidad  | Registro de Parqueadero | Parqueaderos, Espacios de Estacionamientos |
 | Objeto Entidad  | Registro de servicios adicionales | Servicios Adicionales |
+| Objeto Borde  | Registro de Parqueadero | btnregistrarParqueaderos, formulario registro Parqueadero, mensaje de registro|
+| Objeto Borde  | Registro de servicios adicionales | btnregistrarServicios, formulario registro servicios, mensaje de registro|
   * ##### Diagrama de Secuencia #####
 Diagrama de Secuencia de Pago
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/diagrama%20de%20secuenciaPago.PNG)
