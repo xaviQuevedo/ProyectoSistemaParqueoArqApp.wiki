@@ -25,10 +25,10 @@ La entidad **Servicios Adicionales** manejaremos información como: Tipo de serv
 La entidad **Espacios** manejaremos como dimensiones del espacio, numero de espacios etc la cual posee una relación de agregación con **Parqueadero** lo que quiere decir que sin espacios no se da un **Parqueadero** y tiene una multiplicidad de uno a uno o mas, lo que significa que un **Parqueadero** debe poseer almenos un espacio para poder existir
 ### Modelo de dominio con patrones de diseño ###
 Los patrones que hemos escogido para implementarlos en el proyecto son los siguientes
-####Creacional
+####Creacional#####
 Patrón Abstract factory 
 Se implemento para las formas de pago, dado que el cliente puede tener varias formas de pagar en el tiempo se puede agregar mas métodos de pago.
-#####Estructurales
+#####Estructurales####
 Decorator 
 Se implemento en la clase Servicios Adicionales al agregar servicios adicionales
 #####Comportamiento
