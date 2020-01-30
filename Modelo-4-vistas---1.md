@@ -1,3 +1,17 @@
-El modelo 4 vistas + 1 es un serie de diagramas UML en los cuales explica como va a funcionar el sistema de parqueadero, para la presente materia, la siguiente imagen refleja el modelo:
+El modelo 4 vistas + 1 es un serie de diagramas UML en los cuales explica como va a funcionar el sistema de parqueadero en la cual las 4 vistas son **Logica**, **Despliegue**, **Procesos**, **Física** y la que suma 1 **Escenarios**
+, la siguiente imagen refleja el modelo:
 ![](https://jarroba.com/wp-content/uploads/2012/03/Kruchten.png)
 
+Para el proyecto **Sistema Parqueadero** vamos a utilizar los siguientes diagramas según la vista:
+* **Vista Logica**
+  * ###Diagrama de Clases###
+  * ###Diagrama de Secuencia###
+* **Vista de Despliegue**
+  * ###Diagrama de Componentes###
+  * ###Diagrama de Paquetes###
+* **Vista de Procesos**
+  * ###Diagrama de Actividad###
+* **Vista Física**
+  * ###Diagrama de Despliegue###
+* **+1 Vista de Escenarios**
+  * ###Diagrama de Casos de Uso###
