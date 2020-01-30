@@ -30,9 +30,10 @@ Los patrones que hemos escogido para implementarlos en el proyecto son los sigui
 Se implemento para las formas de pago, dado que el cliente puede tener varias formas de pagar en el tiempo se puede agregar mas métodos de pago.
 ### Estructurales
 #### Decorator 
-Este patron permite agregar dinámicamente funcionalidades suplementarias a un objeto. Se lo implemento en la clase Servicios Adicionales para que facilite agregar otros servicios, es decir que con este patron se decora los objetos para darles más funcionalidad de la que tenian en un principio.
+Este patron permite agregar dinámicamente funcionalidades suplementarias a un objeto. Se lo implemento en la clase Servicios Adicionales para que facilite agregar otros servicios, es decir que con este patron se decora los objetos para darles más funcionalidad de la que tenían en un principio.
 ### Comportamiento
-
+#### State
+Este patron se caracteriza por modificar su comportamiento dependiendo del estado interno en el que se encuentre. Su objetivo es desacoplar el estado de la clase a cual se le aplique. Se lo implemento en la clase Espacios de Estacionamiento debido a que esta va a estar cambiando su disponibilidad con frecuencia.
 
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Modelo%20de%20dominio%20con%20patrones.PNG)
 
