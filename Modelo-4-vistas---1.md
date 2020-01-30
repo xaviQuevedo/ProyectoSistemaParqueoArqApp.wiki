@@ -15,3 +15,4 @@ Para el proyecto **Sistema Parqueadero** vamos a utilizar los siguientes diagram
   * ##### Diagrama de Despliegue #####
 * **+1 Vista de Escenarios**
   * ##### Diagrama de Casos de Uso #####
+![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/raw/master/Diagramas/casos%20de%20uso.PNG)
