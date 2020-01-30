@@ -14,6 +14,7 @@ Para el proyecto **Sistema Parqueadero** vamos a utilizar los siguientes diagram
 | Tipo de objeto | Caso de Uso | Objetos |
 | ------------- | ------------- | ------------- |
 | Objeto Entidad  | Registro de Parqueadero | Parqueaderos, Espacios de Estacionamientos |
+| Objeto Entidad  | Registro de servicios adicionales | Servicios Adicionales |
   * ##### Diagrama de Secuencia #####
 Diagrama de Secuencia de Pago
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/diagrama%20de%20secuenciaPago.PNG)
