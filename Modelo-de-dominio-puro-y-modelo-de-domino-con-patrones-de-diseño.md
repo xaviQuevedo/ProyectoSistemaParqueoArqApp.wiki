@@ -37,3 +37,7 @@ Este patron se caracteriza por modificar su comportamiento dependiendo del estad
 
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Modelo%20de%20dominio%20con%20patrones.PNG)
 
+### Patrones utilizados:###
+**Abstract Factory**
+**Decarator**
+
