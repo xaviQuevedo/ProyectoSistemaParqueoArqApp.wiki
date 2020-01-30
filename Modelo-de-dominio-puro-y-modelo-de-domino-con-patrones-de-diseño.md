@@ -24,6 +24,8 @@ La entidad **Servicios Adicionales** manejaremos información como: Tipo de serv
 
 La entidad **Espacios** manejaremos como dimensiones del espacio, numero de espacios etc la cual posee una relación de agregación con **Parqueadero** lo que quiere decir que sin espacios no se da un **Parqueadero** y tiene una multiplicidad de uno a uno o mas, lo que significa que un **Parqueadero** debe poseer almenos un espacio para poder existir
 ### Modelo de dominio con patrones de diseño ###
+![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Modelo%20de%20dominio%20con%20patrones.PNG)
+
 Los patrones que hemos escogido para implementarlos en el proyecto son los siguientes
 ### Creacional
 #### Patrón Abstract factory 
@@ -35,9 +37,4 @@ Este patron permite agregar dinámicamente funcionalidades suplementarias a un o
 #### State
 Este patron se caracteriza por modificar su comportamiento dependiendo del estado interno en el que se encuentre. Su objetivo es desacoplar el estado de la clase a cual se le aplique. Se lo implemento en la clase Espacios de Estacionamiento debido a que esta va a estar cambiando su disponibilidad con frecuencia.
 
-![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Modelo%20de%20dominio%20con%20patrones.PNG)
-
-### Patrones utilizados:###
-**Abstract Factory**
-**Decarator**
 
