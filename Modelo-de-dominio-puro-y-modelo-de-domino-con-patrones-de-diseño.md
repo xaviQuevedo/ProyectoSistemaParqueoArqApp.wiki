@@ -1,5 +1,5 @@
 ### Modelo de dominio puro ###
-![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Modelo%20de%20dominio%20puro.png?raw=true)
+![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Modelo%20de%20dominio.PNG?raw=true)
 
 | Entidad| Relación| Entidad con la que se relaciona|Multiplicidad|
 | ------------- | ------------- | ------------- |------------- |
