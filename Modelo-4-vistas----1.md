@@ -27,6 +27,8 @@ Diagrama de Secuencia de Pago
 
 * **Vista de Despliegue**
   * ##### Diagrama de Componentes #####
+![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Diagrama%20de%20componentes.PNG)
+
   * ##### Diagrama de Paquetes #####
 * **Vista Física**
   * ##### Diagrama de Despliegue #####
