@@ -10,6 +10,9 @@ Para el proyecto **Sistema Parqueadero** vamos a utilizar los siguientes diagram
   * ##### Diagrama de Clases #####
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/diagrama%20de%20clases.PNG)
 
+| Tipo de objeto | Caso de Uso | Objetos |
+| ------------- | ------------- | ------------- |
+| Objeto Entidad  | Registro de Parqueadero | Parqueaderos, Espacios de Estacionamientos |
   * ##### Diagrama de Secuencia #####
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/diagrama%20de%20secuenciaPago.PNG)
 
