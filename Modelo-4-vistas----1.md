@@ -8,7 +8,7 @@ Para el proyecto **Sistema Parqueadero** vamos a utilizar los siguientes diagram
 ![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/raw/master/Diagramas/casos%20de%20uso.PNG)
 * **Vista Logica**
   * ##### Diagrama de Clases #####
-![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/diagrama%20de%20clases.PNG)
+![](https://github.com/xaviQuevedo/ProyectoSistemaParqueoArqApp/blob/master/Diagramas/Diagrama%20casos%20de%20uso.png?raw=true)
 
 ### Identificación de Objetos
 | Tipo de objeto | Caso de Uso | Objetos |
